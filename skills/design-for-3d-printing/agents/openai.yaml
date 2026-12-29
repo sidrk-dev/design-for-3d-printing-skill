@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design for 3D Printing"
+  short_description: "Design and review FDM parts for fit, strength and assembly"
+  default_prompt: "Use $design-for-3d-printing to design or review this part for strength, assembly access and support removal."
